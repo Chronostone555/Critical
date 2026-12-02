@@ -1,0 +1,12 @@
+{
+ "replace": [
+  [
+   "CHECK = {  # pixel checks on an OWLv2 box: [(measure, at least, at most), ...]\n    \"hazelnut_print\": [('white_ink', 0.02, None)],\n    \"metal_nut_scratch\": [('colour', None, 30)],\n    \"hazelnut_hole\": [('dark_in', 0.02, None)],\n    \"hazelnut_crack\": [('dark_in', 0.005, None)],\n    \"metal_nut_color\": [('sat_frac', 0.002, None)],\n    \"metal_nut_bent\": [('turn', 2.5, None)],\n}\n",
+   "CHECK = {  # pixel checks on an OWLv2 box: [(measure, at least, at most), ...]\n    \"hazelnut_print\": [('white_ink', 0.02, None)],\n    \"metal_nut_scratch\": [('colour', None, 30), ('lap_ratio', None, 1.2)],\n    \"hazelnut_hole\": [('dark_in', 0.02, None), ('ring_de', 8, None)],\n    \"hazelnut_crack\": [('dark_in', 0.005, None), ('line90', 20, None)],\n    \"metal_nut_color\": [('sat_frac', 0.002, None)],\n    \"metal_nut_bent\": [('turn', 2.5, None), ('edge_frac', 0.2, None)],\n    \"bottle_contamination\": [('ring_de', 3, None)],\n    \"bottle_broken_small\": [('line90', 40, None)],\n}\n#   V9: scratch box no busier (Laplacian) than its ring; bent box must touch the outline; crack/broken_small need a thin dark\n#   line; hole/contamination must differ in colour from the ring around them\n"
+  ],
+  [
+   "RESCUE = {\"bottle_broken_large\": (0.65, 'turn', 4), \"bottle_broken_small\": [(0.5, 'white_ink', 0.02), (0.85, 'turn', 7)], \"metal_nut_bent\": (0.8, 'turn', 5), \"metal_nut_color\": (0.5, 'turn', 2)}  # defect type: (factor, measure, at least) or a list of them - a box scoring between factor x threshold and the",
+   "RESCUE = {\"bottle_broken_large\": (0.65, 'turn', 4), \"bottle_broken_small\": [(0.5, 'white_ink', 0.02), (0.85, 'turn', 7)], \"metal_nut_bent\": (0.8, 'turn', 5), \"metal_nut_color\": (0.5, 'turn', 2),\n          \"hazelnut_crack\": [(0.5, 'line90', 30)], \"hazelnut_cut\": [(0.7, 'line90', 30)]}  # defect type: (factor, measure, at least) or a list of them - a box scoring between factor x threshold and the"
+  ]
+ ]
+}
