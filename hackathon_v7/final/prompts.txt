@@ -1,0 +1,52 @@
+[bottle_broken_large]   # ขวด: ปากขวดแตก บิ่นเป็นชิ้นใหญ่
+damaged glass
+damage
+
+[bottle_broken_small]   # ขวด: ปากขวดบิ่นเล็กน้อย
+a chipped glass edge
+a chipped bottle rim
+
+[bottle_contamination]  # ขวด: มีสิ่งปนเปื้อนในขวด (คราบ / เส้นใย)
+oil
+a white line
+a piece of thread
+
+[hazelnut_crack]        # เฮเซลนัท: เปลือกแตกร้าว
+a cracked nut shell
+a cracked egg
+a cracked open nut
+- a rough grey patch
+- a perfect brown hazelnut
+
+[hazelnut_cut]          # เฮเซลนัท: รอยบาก / รอยตัด
+a slash
+
+[hazelnut_hole]         # เฮเซลนัท: รูเจาะ
+a drilled hole
+a rotten spot
+
+[hazelnut_print]        # เฮเซลนัท: รอยหมึกพิมพ์สีขาว
+white paint
+white writing
+white writing on nut
+
+[metal_nut_bent]        # น็อตโลหะ: ขางอ
+a crooked metal prong
+damage
+a crooked steel tab
+a bent steel claw
+- a flat metal tab
+
+[metal_nut_color]       # น็อตโลหะ: สีเปื้อน
+ink
+a colored patch
+red paint
+an ink blot
+
+[metal_nut_flip]        # น็อตโลหะ: วางคว่ำ (กรอบคลุมทั้งชิ้น, my_filter ดูผิวด้วย OpenCV)
+a metal nut
+
+[metal_nut_scratch]     # น็อตโลหะ: รอยขีดข่วน (คำ "grey brown scratch on metal" มาจาก ChatGPT)
+a brown scrape
+brown streaks on metal face
+grey brown scratch on metal
